@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web - Pantalla Dividida</title>
+    <!-- Vinculación exclusiva al CSS de la pantalla de inicio -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Menú Superior Horizontal -->
+    <header>
+        <div class="logo">
+            <a href="#inicio">
+                <img src="Modelos/logo.png" alt="Logo de la marca" class="logo-img">
+            </a>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#logros">Logros</a></li>
+                <li><a href="#personal">Personal</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenedor principal de la Pantalla Dividida -->
+    <section class="banner-container">
+        
+        <!-- MITAD IZQUIERDA: AUTOMÓVILES -->
+        <div class="split-side left">
+            <div class="content-overlay">
+                <h1>AUTOMÓVILES</h1>
+                <a href="automoviles.html" class="btn-ingresar">INGRESA AQUÍ</a>
+            </div>
+            
+            <!-- Carrusel interno de imágenes para el lado izquierdo -->
+            <div class="slides-wrapper" id="carousel-left">
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=1000&auto=format&fit=crop" alt="Auto 1">
+                    <div class="leyenda">Esta es la leyenda para la primera imagen (Autos).</div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1000&auto=format&fit=crop" alt="Auto 2">
+                    <div class="leyenda">Esta es la leyenda para la segunda imagen (Autos).</div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1000&auto=format&fit=crop" alt="Auto 3">
+                    <div class="leyenda">Esta es la leyenda para la tercera imagen (Autos).</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MITAD DERECHA: VEHÍCULOS COMERCIALES -->
+        <div class="split-side right">
+            <div class="content-overlay">
+                <h1>VEHÍCULOS COMERCIALES</h1>
+                <!-- Enlace actualizado a comerciales.html -->
+                <a href="comerciales.html" class="btn-ingresar">INGRESA AQUÍ</a>
+            </div>
+            
+            <!-- Carrusel interno de imágenes de camiones comerciales -->
+            <div class="slides-wrapper" id="carousel-right">
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=1000&auto=format&fit=crop" alt="Camión Comercial 1">
+                    <div class="leyenda">Tecnología de carga pesada.</div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1516576475527-e7355b6de211?q=80&w=1000&auto=format&fit=crop" alt="Camión Comercial 2">
+                    <div class="leyenda">Eficiencia en el transporte.</div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1000&auto=format&fit=crop" alt="Camión Comercial 3">
+                    <div class="leyenda">Rendimiento garantizado.</div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

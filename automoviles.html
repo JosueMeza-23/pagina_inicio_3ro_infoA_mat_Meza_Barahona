@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelos de Automóviles</title>
+    <!-- Vinculación al CSS del catálogo -->
+    <link rel="stylesheet" href="automoviles.css">
+    <!-- Iconos globales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO / NAVBAR CON MEGA MENÚ INTEGRADO -->
+    <header>
+        <div class="logo">
+            <a href="#inicio">
+                <img src="Modelos/logo.png" alt="Logo de la marca" class="logo-img">
+            </a>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li class="dropdown-item">
+                    <a href="#" id="nav-pasajeros" class="active-nav">Pasajeros <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+                    
+                    <!-- MEGA MENÚ DESPLEGABLE -->
+                    <div class="mega-dropdown" id="pasajeros-dropdown">
+                        <div class="mega-tabs-bar">
+                            <span class="mega-tab active" data-mega-filter="all">TODOS</span>
+                            <span class="mega-tab" data-mega-filter="clase-a">CLASE A</span>
+                            <span class="mega-tab" data-mega-filter="clase-c">CLASE C</span>
+                            <span class="mega-tab" data-mega-filter="clase-e">CLASE E</span>
+                            <span class="mega-tab" data-mega-filter="eqa">EQA</span>
+                            <span class="mega-tab" data-mega-filter="gla">GLA</span>
+                            <span class="mega-tab" data-mega-filter="glc">GLC</span>
+                            <span class="mega-tab" data-mega-filter="gle">GLE</span>
+                        </div>
+                        
+                        <div class="mega-products-container">
+                            <div class="mega-products-grid">
+                                
+                                <!-- CLASE A -->
+                                <div class="mega-product-card" data-mega-cat="clase-a">
+                                    <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?q=80&w=300" alt="Clase A">
+                                    <h4>CLASE A HATCHBACK</h4>
+                                    <p class="price">Desde: $43,990</p>
+                                    <div class="card-links">
+                                        <a href="#">Cotizar <i class="fa-solid fa-chevron-right"></i></a> 
+                                        <a href="#">Configurar <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+
+                                <!-- CLASE C -->
+                                <div class="mega-product-card" data-mega-cat="clase-c">
+                                    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=300" alt="Clase C">
+                                    <h4>CLASE C SEDÁN</h4>
+                                    <p class="price">Desde: $62,990</p>
+                                    <div class="card-links">
+                                        <a href="#">Cotizar <i class="fa-solid fa-chevron-right"></i></a> 
+                                        <a href="#">Configurar <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+
+                                <!-- CLASE E -->
+                                <div class="mega-product-card" data-mega-cat="clase-e">
+                                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?q=80&w=300" alt="Clase E">
+                                    <h4>CLASE E EXECUTIVE</h4>
+                                    <p class="price">Desde: $81,500</p>
+                                    <div class="card-links">
+                                        <a href="#">Cotizar <i class="fa-solid fa-chevron-right"></i></a> 
+                                        <a href="#">Configurar <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+
+                                <!-- EQA -->
+                                <div class="mega-product-card" data-mega-cat="eqa">
+                                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=300" alt="EQA">
+                                    <h4>EQA SUV ELÉCTRICO</h4>
+                                    <p class="price">Desde: $69,990</p>
+                                    <div class="card-links">
+                                        <a href="#">Cotizar <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+
+                                <!-- GLA -->
+                                <div class="mega-product-card" data-mega-cat="gla">
+                                    <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=300" alt="GLA">
+                                    <h4>GLA COMPACT SUV</h4>
+                                    <p class="price">Desde: $54,990</p>
+                                    <div class="card-links">
+                                        <a href="#">Cotizar <i class="fa-solid fa-chevron-right"></i></a> 
+                                        <a href="#">Configurar <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+
+                                <!-- GLC -->
+                                <div class="mega-product-card" data-mega-cat="glc">
+                                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=300" alt="GLC">
+                                    <h4>GLC ADVANCED COUPÉ</h4>
+                                    <p class="price">Desde: $78,990</p>
+                                    <div class="card-links">
+                                        <a href="#">Cotizar <i class="fa-solid fa-chevron-right"></i></a> 
+                                        <a href="#">Configurar <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+
+                                <!-- GLE -->
+                                <div class="mega-product-card" data-mega-cat="gle">
+                                    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=300" alt="GLE">
+                                    <h4>GLE PREMIUM SUV</h4>
+                                    <p class="price">Desde: $104,990</p>
+                                    <div class="card-links">
+                                        <a href="#">Cotizar <i class="fa-solid fa-chevron-right"></i></a> 
+                                        <a href="#">Configurar <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="#comerciales">Comerciales <i class="fa-solid fa-chevron-down arrow-icon"></i></a></li>
+                <li><a href="#concesionarios">Concesionarios <i class="fa-solid fa-chevron-down arrow-icon"></i></a></li>
+                <li><a href="#cotizador">Cotizador <i class="fa-solid fa-chevron-down arrow-icon"></i></a></li>
+                <li><a href="#taller">Taller y Repuestos <i class="fa-solid fa-chevron-down arrow-icon"></i></a></li>
+                <li><a href="#seminuevos">Seminuevos</a></li>
+                <li><a href="#compania">Compañía</a></li>
+            </ul>
+        </nav>
+        <div class="search-icon-btn"><i class="fa-solid fa-magnifying-glass"></i></div>
+    </header>
+
+    <!-- HERO BANNER DINÁMICO (CARRUSEL PRINCIPAL) -->
+    <section class="hero-carousel">
+        <div class="carousel-inner">
+            
+            <!-- Diapositiva 1: GLC 350E (Activa por defecto) -->
+            <div class="carousel-slide slide-glc active">
+                <div class="slide-content">
+                    <h1>GLC 350e Plug-in</h1>
+                    <p class="tagline">Más autonomía. Más potencia. Menor consumo.</p>
+                    <div class="slide-actions">
+                        <a href="#" class="btn-hero primary">Ver Modelo</a>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=800" alt="Mercedes GLC 350e" class="slide-car-img">
+            </div>
+
+            <!-- Diapositiva 2: C 350E -->
+            <div class="carousel-slide slide-c-class">
+                <div class="slide-content">
+                    <h1>C 350e Plug-in</h1>
+                    <p class="tagline">Más autonomía. Más potencia. Menor consumo.</p>
+                    <div class="slide-actions">
+                        <a href="#" class="btn-hero primary">Ver Modelo</a>
+                        <a href="#" class="btn-hero secondary">Cotizar</a>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?q=80&w=800" alt="Mercedes C 350e" class="slide-car-img">
+            </div>
+
+            <!-- Diapositiva 3: GLC COUPÉ -->
+            <div class="carousel-slide slide-glc-coupe">
+                <div class="slide-content">
+                    <h1>GLC 350e Coupé Plug-in</h1>
+                    <p class="tagline">Más autonomía. Más potencia. Menor consumo.</p>
+                    <div class="slide-actions">
+                        <a href="#" class="btn-hero primary">Ver Modelo</a>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=800" alt="Mercedes GLC Coupé" class="slide-car-img">
+            </div>
+
+        </div>
+
+        <!-- CONTROLES INFERIORES -->
+        <div class="carousel-controls">
+            <button class="carousel-dot active" data-slide="0"></button>
+            <button class="carousel-dot" data-slide="1"></button>
+            <button class="carousel-dot" data-slide="2"></button>
+            <button class="btn-carousel-toggle" id="carousel-play-pause">
+                <span>║</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SELECCIONADORA DE MODELOS PRINCIPAL -->
+    <section class="models-selector">
+        <h2>Conoce los modelos</h2>
+        <p class="section-subtitle">Clasificación por Línea</p>
+        
+        <div class="filter-tabs">
+            <span class="tab active" data-filter="all">Todos</span>
+            <span class="tab" data-filter="clase-a">Clase A</span>
+            <span class="tab" data-filter="clase-c">Clase C</span>
+            <span class="tab" data-filter="clase-e">Clase E</span>
+            <span class="tab" data-filter="eqa">EQA</span>
+            <span class="tab" data-filter="gla">GLA</span>
+            <span class="tab" data-filter="glc">GLC</span>
+            <span class="tab" data-filter="gle">GLE</span>
+        </div>
+
+        <div class="slider-container-wrapper">
+            <button class="slider-arrow prev-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="models-slider-container">
+                <div class="models-slider-track" style="display: flex; transition: transform 0.4s ease-in-out;">
+                    
+                    <!-- GRUPO CLASE A -->
+                    <div class="model-item-card" data-category="clase-a"><img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?q=80&w=300" alt="A1"><p>Hatchback Deportivo A1</p></div>
+                    <div class="model-item-card" data-category="clase-a"><img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?q=80&w=300" alt="A2"><p>Sedán Compacto A2</p></div>
+                    <div class="model-item-card" data-category="clase-a"><img src="https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?q=80&w=300" alt="A3"><p>Urbano Advanced A3</p></div>
+                    <div class="model-item-card" data-category="clase-a"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=300" alt="A4"><p>Sport Evolution A4</p></div>
+                    <div class="model-item-card" data-category="clase-a"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=300" alt="A5"><p>City Coupé A5</p></div>
+                    <div class="model-item-card" data-category="clase-a"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=300" alt="A6"><p>Performance Track A6</p></div>
+
+                    <!-- GRUPO CLASE C -->
+                    <div class="model-item-card" data-category="clase-c"><img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?q=80&w=300" alt="C1"><p>Sedán Ejecutivo C1</p></div>
+                    <div class="model-item-card" data-category="clase-c"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=300" alt="C2"><p>Touring Familiar C2</p></div>
+                    <div class="model-item-card" data-category="clase-c"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=300" alt="C3"><p>Gran Coupé C3</p></div>
+                    <div class="model-item-card" data-category="clase-c"><img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=300" alt="C4"><p>Dynamic Edition C4</p></div>
+                    <div class="model-item-card" data-category="clase-c"><img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=300" alt="C5"><p>Prestige Line C5</p></div>
+                    <div class="model-item-card" data-category="clase-c"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=300" alt="C6"><p>Track Sport C6</p></div>
+
+                    <!-- GRUPO CLASE E -->
+                    <div class="model-item-card" data-category="clase-e"><img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=300" alt="E1"><p>Luxury Sedán E1</p></div>
+                    <div class="model-item-card" data-category="clase-e"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=300" alt="E2"><p>Business Master E2</p></div>
+                    <div class="model-item-card" data-category="clase-e"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=300" alt="E3"><p>Exclusive Touring E3</p></div>
+                    <div class="model-item-card" data-category="clase-e"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?q=80&w=300" alt="E4"><p>Premium Avantgarde E4</p></div>
+                    <div class="model-item-card" data-category="clase-e"><img src="Modelos/Supreme Coupé E5.jpg" alt="E5"><p>Supreme Coupé E5</p></div>
+                    <div class="model-item-card" data-category="clase-e"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=300" alt="E6"><p>Limited Velocity E6</p></div>
+
+                    <!-- GRUPO EQA -->
+                    <div class="model-item-card" data-category="eqa"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=300" alt="EQA1"><p>Efecto Eléctrico EQA1</p></div>
+                    <div class="model-item-card" data-category="eqa"><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=300" alt="EQA2"><p>Urban Crossover EQA2</p></div>
+                    <div class="model-item-card" data-category="eqa"><img src="Modelos/Futuristic EQA3.jpg" alt="EQA3"><p>Futuristic EQA3</p></div>
+                    <div class="model-item-card" data-category="eqa"><img src="https://images.unsplash.com/photo-1506015391300-4802dc74de2e?q=80&w=300" alt="EQA4"><p>Eco Confort EQA4</p></div>
+                    <div class="model-item-card" data-category="eqa"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=300" alt="EQA5"><p>Smart Charge EQA5</p></div>
+                    <div class="model-item-card" data-category="eqa"><img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?q=80&w=300" alt="EQA6"><p>Sustentable Pro EQA6</p></div>
+
+                    <!-- GRUPO GLA -->
+                    <div class="model-item-card" data-category="gla"><img src="https://images.unsplash.com/photo-1506015391300-4802dc74de2e?q=80&w=300" alt="GLA1"><p>Crossover Activo GLA1</p></div>
+                    <div class="model-item-card" data-category="gla"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=300" alt="GLA2"><p>Adventure Line GLA2</p></div>
+                    <div class="model-item-card" data-category="gla"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=300" alt="GLA3"><p>City Trail GLA3</p></div>
+                    <div class="model-item-card" data-category="gla"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=300" alt="GLA4"><p>Urbano Explorer GLA4</p></div>
+                    <div class="model-item-card" data-category="gla"><img src="https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=300" alt="GLA5"><p>Compact Tracker GLA5</p></div>
+                    <div class="model-item-card" data-category="gla"><img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?q=80&w=300" alt="GLA6"><p>Sport X GLA6</p></div>
+
+                    <!-- GRUPO GLC -->
+                    <div class="model-item-card" data-category="glc"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=300" alt="GLC1"><p>Hybrid Control GLC1</p></div>
+                    <div class="model-item-card" data-category="glc"><img src="Modelos/Coupé Advanced GLC2.jpg" alt="GLC2"><p>Coupé Advanced GLC2</p></div>
+                    <div class="model-item-card" data-category="glc"><img src="https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=300" alt="GLC3"><p>Family SUV GLC3</p></div>
+                    <div class="model-item-card" data-category="glc"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=300" alt="GLC4"><p>Offroad Master GLC4</p></div>
+                    <div class="model-item-card" data-category="glc"><img src="Modelos/Elegance Protect GLC5.jpg" alt="GLC5"><p>Elegance Protect GLC5</p></div>
+                    <div class="model-item-card" data-category="glc"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=300" alt="GLC6"><p>Veloce Pro GLC6</p></div>
+
+                    <!-- GRUPO GLE -->
+                    <div class="model-item-card" data-category="gle"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=300" alt="GLE1"><p>All-Terrain Titan GLE1</p></div>
+                    <div class="model-item-card" data-category="gle"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=300" alt="GLE2"><p>Supreme Max GLE2</p></div>
+                    <div class="model-item-card" data-category="gle"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=400" alt="GLE3"><p>Luxury Cruise GLE3</p></div>
+                    <div class="model-item-card" data-category="gle"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=300" alt="GLE4"><p>Power Line GLE4</p></div>
+                    <div class="model-item-card" data-category="gle"><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=300" alt="GLE5"><p>Overland Pro GLE5</p></div>
+                    <div class="model-item-card" data-category="gle"><img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?q=80&w=300" alt="GLE6"><p>Championship VIP GLE6</p></div>
+
+                </div>
+            </div>
+            
+            <button class="slider-arrow next-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN CORREGIDA: NUESTROS SERVICIOS (EN TRES COLUMNAS RÍGIDAS)
+         ========================================================================== -->
+    <section class="premium-services">
+        <h2 class="services-main-title">NUESTROS SERVICIOS</h2>
+        <div class="services-container-grid">
+            
+            <!-- Tarjeta 1: Concesionarios -->
+            <a href="#concesionarios" class="premium-service-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=600" alt="Concesionarios">
+                </div>
+                <div class="card-dark-overlay">
+                    <div class="card-content-box">
+                        <i class="fa-solid fa-gear service-main-icon"></i>
+                        <h3>CONCESIONARIOS</h3>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Tarjeta 2: Taller -->
+            <a href="#taller" class="premium-service-card">
+                <div class="card-image-wrapper">
+                    <img src="Modelos/taller.jpg" alt="Taller">
+                </div>
+                <div class="card-dark-overlay">
+                    <div class="card-content-box">
+                        <i class="fa-solid fa-wrench service-main-icon"></i>
+                        <h3>TALLER</h3>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Tarjeta 3: Cotizar -->
+            <a href="#cotizador" class="premium-service-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1516515429572-bf32372f2409?q=80&w=600" alt="Cotizar">
+                </div>
+                <div class="card-dark-overlay">
+                    <div class="card-content-box">
+                        <i class="fa-solid fa-circle-dot service-main-icon"></i>
+                        <h3>COTIZAR</h3>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN NOVEDADES / BLOG -->
+    <section class="blog-section">
+        <span class="subtitle">BLOG</span>
+        <h2>Novedades</h2>
+        <p class="description">Entra a nuestro blog y descubre las noticias, tips y otras publicaciones que tenemos para ti</p>
+        
+        <div class="blog-grid">
+            
+            <!-- Tarjeta 1 -->
+            <div class="blog-card">
+                <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?q=80&w=400" alt="Nota 1">
+                <div class="blog-body">
+                    <h4>La 3ra válida del Stardrive Championship de alta gama</h4>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="blog-card">
+                <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=400" alt="Nota 2">
+                <div class="blog-body">
+                    <h4>Inauguración de la nueva competencia monomarca en el circuito principal</h4>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="blog-card">
+                <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=400" alt="Nota 3">
+                <div class="blog-body">
+                    <h4>Guía práctica para Identificar Repuestos Originales en tu vehículo</h4>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 4 -->
+            <div class="blog-card">
+                <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=400" alt="Nota 4">
+                <div class="blog-body">
+                    <h4>Alianza estratégica de indumentaria deportiva con el equipo oficial de carrera</h4>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN VIDEO LOCAL FINAL -->
+    <section class="video-section">
+        <div class="video-container">
+            <h2>Descubre la Experiencia</h2>
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="videos/video 1.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
+        </div>
+    </section>
+    
+    <script src="automoviles.js"></script>
+</body>
+</html>

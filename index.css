@@ -1,0 +1,225 @@
+/* ==========================================================================
+   ESTILOS GENERALES
+   ========================================================================== */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Evita scrolls incómodos en la pantalla de inicio */
+    background-color: #000;
+}
+
+/* ==========================================================================
+   ENCABEZADO / NAVBAR (MENÚ HORIZONTAL)
+   ========================================================================== */
+header {
+    position: absolute; /* Se superpone de forma transparente sobre la pantalla dividida */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between; /* Envía el logo a la izquierda y el menú a la derecha */
+    align-items: center;
+    padding: 0 50px;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4) 70%, rgba(0,0,0,0) 100%);
+    z-index: 100; /* Siempre por encima de los carruseles */
+}
+
+header .logo h2 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.nav-menu {
+    display: flex; /* Alinea los elementos de la lista en fila horizontal */
+    list-style: none;
+    gap: 35px; /* Espacio equilibrado entre links */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-menu li a:hover {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff; /* Subrayado sutil al hacer hover */
+}
+
+/* ==========================================================================
+   CONTENEDOR DE PANTALLA DIVIDIDA
+   ========================================================================== */
+.banner-container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.split-side {
+    position: relative;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    transition: width 0.5s ease;
+}
+
+/* Efecto hover opcional: expande ligeramente el lado activo */
+.split-side:hover {
+    width: 52%;
+}
+.split-side:hover ~ .split-side {
+    width: 48%;
+}
+
+/* ==========================================================================
+   CARRUSELES INTERNOS Y CAPAS DE CONTENIDO
+   ========================================================================== */
+.slides-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%); /* Oscurece las fotos para que resalten las letras */
+}
+
+/* Textos sobrepuestos (Títulos y Botones) */
+.content-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    text-align: center;
+    width: 80%;
+}
+
+.content-overlay h1 {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+}
+
+.btn-ingresar {
+    display: inline-block;
+    padding: 12px 35px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border: 2px solid #ffffff;
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-ingresar:hover {
+    background-color: #ffffff;
+    color: #000000;
+    transform: scale(1.05);
+}
+
+/* Leyendas del carrusel ubicadas en la parte inferior */
+.leyenda {
+    position: absolute;
+    bottom: 40px;
+    left: 5%;
+    right: 5%;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+    text-align: center;
+    z-index: 5;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.8);
+    font-style: italic;
+}
+.btn-ingresar:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.slides-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.leyenda {
+    position: absolute;
+    bottom: 30px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.9);
+    padding: 0 20px;
+    z-index: 6;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 70px; /* Ajusta este valor según la altura deseada para tu header */
+    width: auto;  /* Mantiene las proporciones de la imagen sin deformarla */
+    display: block;
+}

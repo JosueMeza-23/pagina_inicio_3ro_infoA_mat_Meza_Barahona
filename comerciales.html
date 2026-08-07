@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehículos Comerciales y de Carga</title>
+    <!-- Vinculación al CSS del catálogo comercial -->
+    <link rel="stylesheet" href="comerciales.css">
+    <!-- Iconos globales fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO / NAVBAR CON MEGA MENÚ INTEGRADO -->
+    <header>
+        <div class="logo">
+            <a href="#inicio">
+                <img src="Modelos/logo.png" alt="Logo de la marca" class="logo-img">
+            </a>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#pasajeros">Pasajeros <i class="fa-solid fa-chevron-down arrow-icon"></i></a></li>
+                <li class="dropdown-item">
+                    <a href="#" id="nav-comerciales" class="active-nav">Comerciales <i class="fa-solid fa-chevron-down arrow-icon"></i></a>
+                    
+                    <!-- MEGA MENÚ DESPLEGABLE COMERCIALES -->
+                    <div class="mega-dropdown" id="comerciales-dropdown">
+                        <div class="mega-tabs-bar">
+                            <span class="mega-tab active" data-mega-filter="all">TODOS</span>
+                            <span class="mega-tab" data-mega-filter="vans">VANS</span>
+                            <span class="mega-tab" data-mega-filter="camiones">CAMIONES</span>
+                            <span class="mega-tab" data-mega-filter="chasis">CHASIS Y BUSES</span>
+                        </div>
+                        
+                        <div class="mega-products-container">
+                            <div class="mega-products-grid">
+                                <!-- Sprinter 316 -->
+                                <div class="mega-product-card" data-mega-cat="vans">
+                                    <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=300" alt="Furgoneta Sprinter">
+                                    <h4>SPRINTER 316 VAN</h4>
+                                    <p class="price">Consulte Cotización</p>
+                                    <div class="card-links">
+                                        <a href="#">Ver Modelo <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+                                <!-- Actros -->
+                                <div class="mega-product-card" data-mega-cat="camiones">
+                                    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=300" alt="Camión Mercedes Actros">
+                                    <h4>ACTROS Heavy Duty</h4>
+                                    <p class="price">Consulte Cotización</p>
+                                    <div class="card-links">
+                                        <a href="#">Ver Modelo <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+                                <!-- Chasis OF -->
+                                <div class="mega-product-card" data-mega-cat="chasis">
+                                    <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=300" alt="Autobús Chasis">
+                                    <h4>CHASIS BUS OF 1723/59</h4>
+                                    <p class="price">Consulte Cotización</p>
+                                    <div class="card-links">
+                                        <a href="#">Ver Modelo <i class="fa-solid fa-chevron-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="#concesionarios">Concesionarios <i class="fa-solid fa-chevron-down arrow-icon"></i></a></li>
+                <li><a href="#cotizador">Cotizador <i class="fa-solid fa-chevron-down arrow-icon"></i></a></li>
+                <li><a href="#taller">Taller y Repuestos <i class="fa-solid fa-chevron-down arrow-icon"></i></a></li>
+                <li><a href="#seminuevos">Seminuevos</a></li>
+                <li><a href="#compania">Compañía</a></li>
+            </ul>
+        </nav>
+        <div class="search-icon-btn"><i class="fa-solid fa-magnifying-glass"></i></div>
+    </header>
+
+    <!-- HERO BANNER DINÁMICO (CARRUSEL PRINCIPAL) -->
+    <section class="hero-carousel">
+        <div class="carousel-inner">
+            
+            <!-- Diapositiva 1: Chasis y Buses -->
+            <div class="carousel-slide slide-chasis active">
+                <div class="slide-content">
+                    <h1>CHASIS Y BUSES</h1>
+                    <div class="slide-actions">
+                        <a href="#" class="btn-hero primary">Ver Más</a>
+                        <a href="#" class="btn-hero secondary">Quiero Cotizar</a>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?q=80&w=800" alt="Autobús comercial de pasajeros" class="slide-car-img">
+            </div>
+
+            <!-- Diapositiva 2: Camiones Pesados -->
+            <div class="carousel-slide slide-actros">
+                <div class="slide-content">
+                    <h1>NUEVO ACTROS</h1>
+                    <p class="tagline">Líder en eficiencia, seguridad y confort en largas distancias.</p>
+                    <div class="slide-actions">
+                        <a href="#" class="btn-hero primary">Ver Modelo</a>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800" alt="Camión de carga pesada" class="slide-car-img">
+            </div>
+
+        </div>
+
+        <!-- CONTROLES INFERIORES -->
+        <div class="carousel-controls">
+            <button class="carousel-dot active" data-slide="0"></button>
+            <button class="carousel-dot" data-slide="1"></button>
+            <button class="btn-carousel-toggle" id="carousel-play-pause">
+                <span>║</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SELECCIONADORA DE MODELOS PRINCIPAL -->
+    <section class="models-selector">
+        <h2>Vehículos comerciales y de transporte de carga</h2>
+        
+        <div class="filter-tabs">
+            <span class="tab active" data-filter="all">Todos</span>
+            <span class="tab" data-filter="actros">Actros</span>
+            <span class="tab" data-filter="arocs">Arocs</span>
+            <span class="tab" data-filter="atego">Atego</span>
+            <span class="tab" data-filter="vans">Vans</span>
+            <span class="tab" data-filter="chasis">Chasis</span>
+        </div>
+
+        <div class="slider-container-wrapper">
+            <button class="slider-arrow prev-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="models-slider-container">
+                <div class="models-slider-track">
+                    
+                    <!-- ====== CATEGORÍA: ACTROS (6 Modelos) ====== -->
+                    <div class="model-item-card" data-category="actros">
+                        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=400" alt="Camión Actros semi remolque">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>449 CV</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x4</strong></div>
+                            <div class="spec-col"><span>CAPACIDAD</span><strong>45 TON</strong></div>
+                        </div>
+                        <h3>Actros 2645 LS</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="actros">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=400" alt="Camión de carga logística carretera">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>510 CV</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x4 Max</strong></div>
+                            <div class="spec-col"><span>CAPACIDAD</span><strong>50 TON</strong></div>
+                        </div>
+                        <h3>Actros 2651 LS</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="actros">
+                        <img src="Modelos/Actros 1845 L Rigido.jpg" alt="Actros 1845 L Rigido">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>449 CV</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>4x2</strong></div>
+                            <div class="spec-col"><span>CAPACIDAD</span><strong>32 TON</strong></div>
+                        </div>
+                        <h3>Actros 1845 L Rigido</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="actros">
+                        <img src="Modelos/Actros 2548 StreamSpace.jpg" alt="Actros 2548 StreamSpace">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>476 CV</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x2</strong></div>
+                            <div class="spec-col"><span>CAPACIDAD</span><strong>40 TON</strong></div>
+                        </div>
+                        <h3>Actros 2548 StreamSpace</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="actros">
+                        <img src="Modelos/Actros 2636 LS Megaspace.jpg" alt="Actros 2636 LS Megaspace">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>360 CV</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x4</strong></div>
+                            <div class="spec-col"><span>CAPACIDAD</span><strong>38 TON</strong></div>
+                        </div>
+                        <h3>Actros 2636 LS Megaspace</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="actros">
+                        <img src="Modelos/Actros 4163 SLT Pesado.jpg" alt="Actros 4163 SLT Pesado">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>625 CV</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>8x4 / 4</strong></div>
+                            <div class="spec-col"><span>CAPACIDAD</span><strong>250 TON</strong></div>
+                        </div>
+                        <h3>Actros 4163 SLT Pesado</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <!-- ====== CATEGORÍA: AROCS (6 Modelos) ====== -->
+                    <div class="model-item-card" data-category="arocs">
+                        <img src="Modelos/Arocs 3342 K Dump.jpg" alt="Arocs 3342 K Dump">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>421 CV</strong></div>
+                            <div class="spec-col"><span>TIPO</span><strong>Volquete Tolva</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x4 Volco</strong></div>
+                        </div>
+                        <h3>Arocs 3342 K Dump</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="arocs">
+                        <img src="Modelos/Arocs 4145 K 8x4.jpg" alt="Arocs 4145 K 8x4">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>449 CV</strong></div>
+                            <div class="spec-col"><span>TIPO</span><strong>Extremo Obra</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>8x4 Heavy</strong></div>
+                        </div>
+                        <h3>Arocs 4145 K 8x4</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="arocs">
+                        <img src="Modelos/Arocs 3345 LS Tractor.jpg" alt="Arocs 3345 LS Tractor">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>449 CV</strong></div>
+                            <div class="spec-col"><span>TIPO</span><strong>Tractocamión</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x4 Carretera</strong></div>
+                        </div>
+                        <h3>Arocs 3345 LS Tractor</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="arocs">
+                        <img src="Modelos/Arocs 2636 B Mixer.jpg" alt="Arocs 2636 B Mixer">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>360 CV</strong></div>
+                            <div class="spec-col"><span>TIPO</span><strong>Mixer Concreto</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x4 Mezclador</strong></div>
+                        </div>
+                        <h3>Arocs 2636 B Mixer</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="arocs">
+                        <img src="Modelos/Arocs 3342 Chasis Rigido.jpg" alt="Arocs 3342 Chasis Rigido">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>421 CV</strong></div>
+                            <div class="spec-col"><span>TIPO</span><strong>Chasis c/ Grúa</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x4 Rescate</strong></div>
+                        </div>
+                        <h3>Arocs 3342 Chasis Rigido</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="arocs">
+                        <img src="Modelos/Arocs 4151 AK 8x8.jpg" alt="Arocs 4151 AK 8x8">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>510 CV</strong></div>
+                            <div class="spec-col"><span>TIPO</span><strong>Minería / Extremo</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>8x8 Total</strong></div>
+                        </div>
+                        <h3>Arocs 4151 AK 8x8</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <!-- ====== CATEGORÍA: ATEGO (6 Modelos) ====== -->
+                    <div class="model-item-card" data-category="atego">
+                        <img src="Modelos/Atego 1726 Urbano.jpg" alt="Atego 1726 Urbano">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>256 CV</strong></div>
+                            <div class="spec-col"><span>CARGA</span><strong>11.5 TON</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>4x2 Reparto</strong></div>
+                        </div>
+                        <h3>Atego 1726 Urbano</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="atego">
+                        <img src="Modelos/Atego 1419 Corto.jpg" alt="Atego 1419 Corto">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>185 CV</strong></div>
+                            <div class="spec-col"><span>CARGA</span><strong>9.2 TON</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>4x2 Ligero</strong></div>
+                        </div>
+                        <h3>Atego 1419 Corto</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="atego">
+                        <img src="Modelos/Atego 2426 Doble Troque.jpg" alt="Atego 2426 Doble Troque">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>256 CV</strong></div>
+                            <div class="spec-col"><span>CARGA</span><strong>17.3 TON</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x2 Doble Eje</strong></div>
+                        </div>
+                        <h3>Atego 2426 Doble Troque</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="atego">
+                        <img src="Modelos/Atego 1726 4x4 Militar.jpg" alt="Atego 1726 4x4 Militar">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>256 CV</strong></div>
+                            <div class="spec-col"><span>CARGA</span><strong>10.8 TON</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>4x4 Off-Road</strong></div>
+                        </div>
+                        <h3>Atego 1726 4x4 Militar</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="atego">
+                        <img src="Modelos/Atego 915 MiniTruck.jpg" alt="Atego 915 MiniTruck">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>150 CV</strong></div>
+                            <div class="spec-col"><span>CARGA</span><strong>5.5 TON</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>4x2 Distribución</strong></div>
+                        </div>
+                        <h3>Atego 915 MiniTruck</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="atego">
+                        <img src="Modelos/Atego 3030 Heavy Chassis.jpg" alt="Atego 3030 Heavy Chassis">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>299 CV</strong></div>
+                            <div class="spec-col"><span>CARGA</span><strong>22.0 TON</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>8x2 Cuatro Ejes</strong></div>
+                        </div>
+                        <h3>Atego 3030 Heavy Chassis</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <!-- ====== CATEGORÍA: VANS / FURGONES (6 Modelos) ====== -->
+                    <div class="model-item-card" data-category="vans">
+                        <img src="Modelos/Sprinter 316 Van.jpg" alt="Sprinter 316 Van">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>156 CV</strong></div>
+                            <div class="spec-col"><span>HOMOLOG.</span><strong>Carga Std</strong></div>
+                            <div class="spec-col"><span>PASAJEROS</span><strong>12 + 1</strong></div>
+                        </div>
+                        <h3>Sprinter 316 Van</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="vans">
+                        <img src="Modelos/Sprinter 316 Extra Larga.jpg" alt="Sprinter 316 Extra Larga">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>156 CV</strong></div>
+                            <div class="spec-col"><span>HOMOLOG.</span><strong>Interurbano</strong></div>
+                            <div class="spec-col"><span>PASAJEROS</span><strong>14 + 1</strong></div>
+                        </div>
+                        <h3>Sprinter 316 Extra Larga</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="vans">
+                        <img src="Modelos/Sprinter 516 Maxi.jpg" alt="Sprinter 516 Maxi">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>156 CV</strong></div>
+                            <div class="spec-col"><span>HOMOLOG.</span><strong>Turismo Larga</strong></div>
+                            <div class="spec-col"><span>PASAJEROS</span><strong>19 + 1</strong></div>
+                        </div>
+                        <h3>Sprinter 516 Maxi</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="vans">
+                        <img src="Modelos/Sprinter 416 Furgón.jpg" alt="Sprinter 416 Furgón">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>163 CV</strong></div>
+                            <div class="spec-col"><span>VOLUMEN</span><strong>14 m³ Carga</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>Trasera 4x2</strong></div>
+                        </div>
+                        <h3>Sprinter 416 Furgón</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="vans">
+                        <img src="Modelos/Vito 111 CDI Furgón.jpg" alt="Vito 111 CDI Furgón">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>150 CV</strong></div>
+                            <div class="spec-col"><span>VOLUMEN</span><strong>6.5 m³ Carga</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>Delantera 4x2</strong></div>
+                        </div>
+                        <h3>Vito 111 CDI Furgón</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="vans">
+                        <img src="Modelos/Vito Tourer 119.jpg" alt="Vito Tourer 119">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>190 CV</strong></div>
+                            <div class="spec-col"><span>HOMOLOG.</span><strong>Ejecutivo / VIP</strong></div>
+                            <div class="spec-col"><span>PASAJEROS</span><strong>8 + 1</strong></div>
+                        </div>
+                        <h3>Vito Tourer 119</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <!-- ====== CATEGORÍA: CHASIS Y BUSES (6 Modelos) ====== -->
+                    <div class="model-item-card" data-category="chasis">
+                        <img src="Modelos/OF 1723_59 Bus.jpg" alt="OF 1723 / 59 Bus">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>231 CV</strong></div>
+                            <div class="spec-col"><span>CARGA ÚTIL</span><strong>11.964 KG</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>4x2 Central</strong></div>
+                        </div>
+                        <h3>OF 1723 / 59 Bus</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="chasis">
+                        <img src="Modelos/OH 1622 Rear Engine.jpg" alt="OH 1622 Rear Engine">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>220 CV</strong></div>
+                            <div class="spec-col"><span>CARGA ÚTIL</span><strong>10.500 KG</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>4x2 Trasero</strong></div>
+                        </div>
+                        <h3>OH 1622 Rear Engine</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="chasis">
+                        <img src="Modelos/LO 916 Chasis Pasajeros.jpg" alt="LO 916 Chasis Pasajeros">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>156 CV</strong></div>
+                            <div class="spec-col"><span>CARGA ÚTIL</span><strong>6.200 KG</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>4x2 Microbús</strong></div>
+                        </div>
+                        <h3>LO 916 Chasis Pasajeros</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="chasis">
+                        <img src="Modelos/O 500 RSD Heavy Coach.jpg" alt="O 500 RSD Heavy Coach">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>421 CV</strong></div>
+                            <div class="spec-col"><span>CARGA ÚTIL</span><strong>18.500 KG</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x2 Larga Dist.</strong></div>
+                        </div>
+                        <h3>O 500 RSD Heavy Coach</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="chasis">
+                        <img src="Modelos/Sprinter 516 Chasis Cabina.jpg" alt="Sprinter 516 Chasis Cabina">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>163 CV</strong></div>
+                            <div class="spec-col"><span>CARGA ÚTIL</span><strong>2.800 KG</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>4x2 Chasis-Cab</strong></div>
+                        </div>
+                        <h3>Sprinter 516 Chasis Cabina</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                    <div class="model-item-card" data-category="chasis">
+                        <img src="Modelos/O 500 UA Sistema BRT.jpg" alt="O 500 UA Sistema BRT">
+                        <div class="specs-table">
+                            <div class="spec-col"><span>POTENCIA</span><strong>360 CV</strong></div>
+                            <div class="spec-col"><span>CARGA ÚTIL</span><strong>28.000 KG</strong></div>
+                            <div class="spec-col"><span>TRACCIÓN</span><strong>6x2 Articulado</strong></div>
+                        </div>
+                        <h3>O 500 UA Sistema BRT</h3>
+                        <div class="card-btn-group">
+                            <a href="#" class="btn-card-dark">VER MODELO</a>
+                            <a href="#" class="btn-card-outline">COTIZAR</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <button class="slider-arrow next-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: NUESTROS SERVICIOS -->
+    <section class="premium-services">
+        <h2 class="services-main-title">NUESTROS SERVICIOS</h2>
+        <div class="services-container-grid">
+            
+            <!-- Tarjeta 1: Concesionarios -->
+            <a href="#concesionarios" class="premium-service-card">
+                <div class="card-image-wrapper">
+                    <img src="Modelos/Arocs 3342 Chasis Rigido.jpg" alt="Arocs 3342 Chasis Rigido">
+                </div>
+                <div class="card-dark-overlay">
+                    <div class="card-content-box">
+                        <i class="fa-solid fa-compass service-main-icon"></i>
+                        <h3>CONCESIONARIOS</h3>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Tarjeta 2: Cotizá Repuestos Originales -->
+            <a href="#taller" class="premium-service-card">
+                <div class="card-image-wrapper">
+                    <img src="Modelos/O 500 UA Sistema BRT.jpg" alt="O 500 UA Sistema BRT">
+                </div>
+                <div class="card-dark-overlay">
+                    <div class="card-content-box">
+                        <i class="fa-solid fa-gears service-main-icon"></i>
+                        <h3>COTIZÁ REPUESTOS ORIGINALES</h3>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Tarjeta 3: Cotizador -->
+            <a href="#cotizador" class="premium-service-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?q=80&w=600" alt="Flota de camiones logística y logística urbana">
+                </div>
+                <div class="card-dark-overlay">
+                    <div class="card-content-box">
+                        <i class="fa-solid fa-headset service-main-icon"></i>
+                        <h3>COTIZADOR</h3>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN NOVEDADES / BLOG -->
+    <section class="blog-section">
+        <h2>Novedades</h2>
+        <p class="description">Entra a nuestro blog y descubre las noticias, tips y otras publicaciones que tenemos para ti</p>
+        
+        <div class="blog-grid">
+            <div class="blog-card">
+                <img src="Modelos/Actros 2636 LS Megaspace.jpg" alt="Actros 2636 LS Megaspace">
+                <div class="blog-body">
+                    <h4>¿Qué es un vehículo eléctrico y por qué es una gran elección?</h4>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="Modelos/Atego 1726 4x4 Militar.jpg" alt="Atego 1726 4x4 Militar">
+                <div class="blog-body">
+                    <h4>Talleres Automotrices Mercedes-Benz en Ecuador: Calidad y Confianza</h4>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="Modelos/Arocs 3345 LS Tractor.jpg" alt="Arocs 3345 LS Tractor">
+                <div class="blog-body">
+                    <h4>¿Qué es el sistema de transmisión en un vehículo?</h4>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="Modelos/Actros 4163 SLT Pesado.jpg" alt="Actros 4163 SLT Pesado">
+                <div class="blog-body">
+                    <h4>Transmisión Automática vs. Manual: ¿Cuál es la Mejor Opción para ti?</h4>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN VIDEO LOCAL FINAL -->
+    <section class="video-section">
+        <div class="video-container">
+            <h2>Descubre la Experiencia</h2>
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="videos/video 2.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
+        </div>
+    </section>
+    
+
+    <script src="comerciales.js"></script>
+</body>
+</html>
